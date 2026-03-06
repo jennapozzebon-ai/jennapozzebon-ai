@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Jenna 👋
 
-<!--
-**jennapozzebon-ai/jennapozzebon-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Strategic Operations professional with 5+ years building systems, automating workflows, and executing cross-functional projects in financial services.
 
-Here are some ideas to get you started:
+Currently exploring the intersection of **AI + operations** — building tools that eliminate repetitive work and scale human judgment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 What I work with
+
+- **Data:** SQL · Excel · Power BI (learning)
+
+- **Automation:** Python · Zapier · Claude API
+
+- **Domain:** AML · Compliance · Contracts · RevOps
+
+## 📌 Current Projects
+
+- 🏦 BNPL Compliance Monitor — AI-powered risk flagging tool
+
+- 🤖 Ops Automation Templates — Zapier + Python workflows
+
+## 📫 Connect
+
+[LinkedIn]www.linkedin.com/in/jenna-pozzebon
+ 
