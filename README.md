@@ -20,5 +20,5 @@ Currently exploring the intersection of **AI + operations** — building tools t
 
 ## 📫 Connect
 
-[LinkedIn]www.linkedin.com/in/jenna-pozzebon
+[LinkedIn](https://www.linkedin.com/in/jenna-pozzebon)
  
